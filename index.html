@@ -1,13 +1,124 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
    <meta charset="UTF-8">
    <meta name="viewport" content="width=device-width, initial-scale=1">
-   <title>My First HTML Project</title>
+   <title>Alishan Talib | First Web Project</title>
+   <style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+      
+      * {
+         margin: 0;
+         padding: 0;
+         box-sizing: border-box;
+      }
+      
+      body {
+         font-family: 'Poppins', sans-serif;
+         background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+         min-height: 100vh;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         padding: 15px;
+         color: #fff;
+      }
+      
+      .card {
+         background: rgba(255, 255, 255, 0.1);
+         backdrop-filter: blur(15px);
+         border-radius: 20px;
+         padding: 30px 20px;
+         width: 100%;
+         max-width: 600px;
+         text-align: center;
+         border: 1px solid rgba(255, 255, 255, 0.2);
+         box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+      }
+      
+      h1 {
+         font-size: 1.8rem;
+         font-weight: 700;
+         margin-bottom: 15px;
+         background: linear-gradient(45deg, #fff, #a8d8ff);
+         -webkit-background-clip: text;
+         -webkit-text-fill-color: transparent;
+         word-break: keep-all;
+         line-height: 1.2;
+      }
+      
+      hr {
+         border: none;
+         height: 2px;
+         background: linear-gradient(90deg, transparent, #fff, transparent);
+         margin: 20px 0;
+      }
+      
+      main p {
+         font-size: 1rem;
+         line-height: 1.7;
+         opacity: 0.9;
+         margin-bottom: 15px;
+      }
+      
+      .highlight {
+         color: #a8d8ff;
+         font-weight: 500;
+      }
+      
+      footer {
+         margin-top: 25px;
+         font-size: 0.85rem;
+         opacity: 0.7;
+      }
+      
+      .btn {
+         display: inline-block;
+         margin-top: 15px;
+         padding: 12px 25px;
+         background: #fff;
+         color: #1e3c72;
+         text-decoration: none;
+         border-radius: 50px;
+         font-weight: 600;
+         transition: 0.3s;
+      }
+      
+      .btn:hover {
+         transform: scale(1.05);
+      }
+      
+      /* Tablet */
+      @media (min-width: 500px) {
+         h1 { font-size: 2.5rem; }
+         .card { padding: 40px 30px; }
+      }
+      
+      /* Laptop */
+      @media (min-width: 768px) {
+         h1 { font-size: 3.5rem; }
+         .card { padding: 50px 40px; }
+         main p { font-size: 1.2rem; }
+      }
+   </style>
 </head>
+
 <body>
-   HELLO 👋 WORLD 🌍 
+   <div class="card">
+      <h1>Assalamualaikum</h1>
+      <hr />
+      <main>
+         <p>This is my <span class="highlight">first website</span> ever! 🚀</p>
+         <p>Please give your support for more amazing web creations. I'm currently learning <span class="highlight">CSS, JavaScript, Python</span> and <span class="highlight">AI Tools</span> to build real projects.</p>
+         <a href="https://github.com/alishan211" class="btn" target="_blank">View My GitHub</a>
+      </main>
+      <hr />
+      <footer>
+         Thanks for your time and your review ❤️<br>
+         - Alishan Talib
+      </footer>
+   </div>
 </body>
 
 </html>
